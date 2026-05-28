@@ -25,6 +25,7 @@
 ## 🧑‍🏫 Student Services
 - [Campus Life and Engagements](https://www.mcgill.ca/cle/)
 - [Career Planning Service](https://www.mcgill.ca/caps/)
+- [Hanzilla Jobs](https://jobs.hanzilla.co/locations/montreal/) - Daily-updated Canadian student/recent-grad jobs board with Montreal internships, co-ops, new grad, junior, and entry-level roles across fields
 - [First People's House](https://www.mcgill.ca/fph/)
 - [International Student Services](https://www.mcgill.ca/internationalstudents/)
 
